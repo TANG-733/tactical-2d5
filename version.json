@@ -1,18 +1,18 @@
 {
   "min_code": 4,
-  "latest_code": 4,
-  "latest_name": "1.4",
-  "apk_url": "https://gofile.io/d/XRRXWu07",
-  "win_url": "https://gofile.io/d/cl0FBgxS",
+  "latest_code": 5,
+  "latest_name": "1.5",
+  "apk_url": "https://gofile.io/d/2VTN7sdC",
+  "win_url": "https://gofile.io/d/GeY77vk5",
   "page_url": "https://github.com/TANG-733/tactical-2d5",
   "size_mb": 52.2,
   "win_size_mb": 134.8,
   "notes": [
-    "手机 HUD 与双摇杆整体放大 32%",
-    "右摇杆轻推 16% 就自动开火",
-    "操控队员阵亡后自动接管存活队友",
-    "AI 队友停步射击、前压与贴脸后撤",
-    "主菜单自动检查更新，新版弹窗提示"
+    "AI 队友优先集火你正在打的目标",
+    "自动分左右找射击位，尽量借掩体挡其他枪线",
+    "残血退到你身后继续开火，被打会警觉并提高命中",
+    "自己没视线时会前压找角度，不再原地发呆",
+    "手机 HUD 与摇杆维持放大版，右摇杆轻推 16% 开火"
   ],
   "updated": "2026-11-30"
 }
