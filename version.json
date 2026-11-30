@@ -1,0 +1,13 @@
+{
+  "min_code": 2,
+  "latest_code": 2,
+  "latest_name": "1.2",
+  "apk_url": "https://github.com/TANG-733/tactical-2d5/releases/latest/download/tactical-2d5.apk",
+  "size_mb": 46.3,
+  "notes": [
+    "装备室：六槽位自定义与属性重算",
+    "第 4 关「地铁终点站」与三星结算",
+    "双指缩放与摇杆微调"
+  ],
+  "updated": "2026-11-30"
+}
