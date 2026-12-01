@@ -1,20 +1,19 @@
 {
   "min_code": 4,
-  "latest_code": 7,
-  "latest_name": "1.7",
-  "apk_url": "https://gofile.is/d/lGBCsY",
-  "win_url": "https://gofile.is/d/YoRd8z",
+  "latest_code": 8,
+  "latest_name": "1.8",
+  "apk_url": "https://gofile.is/d/SN8E2Q",
+  "win_url": "https://gofile.is/d/EwiP8a",
   "page_url": "https://github.com/TANG-733/tactical-2d5",
   "size_mb": 52.3,
   "win_size_mb": 134.9,
   "notes": [
+    "修复联机全灭后重开：非房主客户端不重生、停留在结算画面的问题",
+    "房主点「重新部署/下一关」会通知所有客户端一起 reload；客户端点重开也会请求房主统一重开",
     "新增局域网 3 人联机：房主手机当服务器，最多 3 人",
     "公开房同 WiFi 自动出现在列表；私人房凭 4 位房号加入，也可填 IP 直连",
-    "每人固定操控一名队员，房主权威模拟敌人、伤害、门和胜负，掉线队员交回 AI",
-    "Android 补上 INTERNET / WiFi 权限，手机端「检查更新」恢复联网",
-    "修复自动检查与手动检查撞车时误报「检查失败」",
-    "更新器遇到 CDN 缓存旧清单会继续试后面的源，不再被 raw 旧缓存卡住",
-    "保留 1.6 的发现敌情、谁在那儿、惨叫、击杀爆点音与 AI 集火/找射击位"
+    "房主权威模拟敌人、伤害、门和胜负，掉线队员交回 AI",
+    "Android 补上 INTERNET / WiFi 权限；更新器遇到 CDN 旧缓存会继续试后面的源"
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
