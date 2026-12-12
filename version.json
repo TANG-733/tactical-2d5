@@ -1,19 +1,20 @@
 {
   "min_code": 4,
-  "latest_code": 19,
-  "latest_name": "1.15.0",
-  "apk_url": "https://gofile.io/d/LkUMXYIv",
-  "win_url": "https://gofile.io/d/IzC1n25h",
+  "latest_code": 20,
+  "latest_name": "1.16.0",
+  "apk_url": "https://gofile.io/d/uko5oJwR",
+  "win_url": "https://gofile.io/d/rc6axpW4",
   "page_url": "https://github.com/TANG-733/tactical-2d5",
   "size_mb": 50.0,
   "win_size_mb": 128.8,
-  "apk_md5": "643701d388a21d6013c650363d227cbb",
-  "win_md5": "a2506345850e26964b21acb0939ece12",
+  "apk_md5": "f4a8da0cf7f46c0b3aa325fcbc8e541e",
+  "win_md5": "b6605774f37cd35321ed398cb65d2701",
   "notes": [
-    "1.15 派系：第 1–2 关民兵、3–4 关卡特尔、5–6 关特勤，分别修正命中/护甲/反应/移速",
-    "警戒三级：破门、爆炸、闪光、诱饵、绊雷、探照灯等大噪音累积热度；1/2/3 级搜索，2 级加 1 名增援，3 级加 2 名",
-    "第 3–6 关人质附近布 2–3 个绊雷，0.55 米内起爆，靠近 1.35 米按 X 拆除；HUD 显示派系与警戒等级",
-    "新增音效：派系无线电 faction、绊雷 trap、警戒升级 alarm2；1.14 同步指令与 1.13 战役合同板全部保留"
+    "1.16 敌人 AI 2.0：守卫改走 A*，绕开墙体/集装箱/高货架，一扇关着的门不再能挡住整局",
+    "会推门；2 级警戒、门上有门楔、重甲兵直接砸门（1.35 秒，抵门 2.9 秒），门板变暗红并浮出倒计时",
+    "3 级警戒破门前先往门内丢闪光；破门后按 direct/suppress/flank 错峰 0/0.55/1.0 秒进门清房",
+    "玩家反制：靠近关闭的门按 X 装/撤门楔（破门 +1.55 秒），门边 HUD 显示「门后 N 人」",
+    "警戒升级只叫最近 5 名，3 级封锁才全员出动，搜索 13/18/23 秒；1.15 派系/绊雷与 1.14 同步指令全部保留"
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-12"
 }
